@@ -1,0 +1,12 @@
+# Only the site, its build scripts and the README are published.
+/*
+!/.gitignore
+!/README.md
+!/vercel.json
+!/site/
+!/tools/
+/tools/*
+!/tools/*.py
+!/tools/*.sh
+!/tools/images.json
+.DS_Store

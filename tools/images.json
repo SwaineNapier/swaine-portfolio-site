@@ -1,0 +1,506 @@
+{
+ "pav-render": {
+  "w": 2400,
+  "h": 1800,
+  "kind": "photo",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "pav-plan": {
+  "w": 3000,
+  "h": 2250,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "pav-sections": {
+  "w": 3000,
+  "h": 2250,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "pav-ground": {
+  "w": 896,
+  "h": 1200,
+  "kind": "photo",
+  "sizes": {
+   "800": 800
+  },
+  "fallback": false
+ },
+ "pav-balcony": {
+  "w": 896,
+  "h": 1191,
+  "kind": "photo",
+  "sizes": {
+   "800": 800
+  },
+  "fallback": false
+ },
+ "lib-ground": {
+  "w": 3000,
+  "h": 2653,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "lib-shadows": {
+  "w": 1066,
+  "h": 992,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800
+  },
+  "fallback": false
+ },
+ "lib-context": {
+  "w": 3000,
+  "h": 2068,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "lib-section": {
+  "w": 3000,
+  "h": 1942,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "lib-plans-1": {
+  "w": 3000,
+  "h": 1788,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "lib-plans-2": {
+  "w": 3000,
+  "h": 1791,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "lib-view-1": {
+  "w": 1768,
+  "h": 1330,
+  "kind": "photo",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "lib-view-2": {
+  "w": 1768,
+  "h": 1020,
+  "kind": "photo",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-site": {
+  "w": 3000,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-axon": {
+  "w": 1198,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800
+  },
+  "fallback": false
+ },
+ "fen-dia-1": {
+  "w": 3000,
+  "h": 887,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-dia-2": {
+  "w": 2521,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-dia-3": {
+  "w": 2522,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-ground": {
+  "w": 2763,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-floor": {
+  "w": 2761,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-sec-aa": {
+  "w": 3000,
+  "h": 1415,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-sec-bb": {
+  "w": 3000,
+  "h": 1833,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-unit-1": {
+  "w": 2850,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-unit-2": {
+  "w": 2243,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-unit-3": {
+  "w": 2813,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-unit-4": {
+  "w": 2889,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-hall": {
+  "w": 2400,
+  "h": 1350,
+  "kind": "photo",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-court": {
+  "w": 2400,
+  "h": 1350,
+  "kind": "photo",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-elev": {
+  "w": 2400,
+  "h": 1350,
+  "kind": "photo",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "che-stake": {
+  "w": 3000,
+  "h": 2147,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "che-barriers": {
+  "w": 3000,
+  "h": 1942,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "che-context": {
+  "w": 2059,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "che-bubble": {
+  "w": 3000,
+  "h": 2682,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "che-plan": {
+  "w": 2059,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "che-section": {
+  "w": 3000,
+  "h": 2014,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "che-family": {
+  "w": 2878,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "che-show": {
+  "w": 2875,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "che-axon": {
+  "w": 2560,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "che-model-1": {
+  "w": 2400,
+  "h": 1800,
+  "kind": "photo",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "che-model-2": {
+  "w": 2400,
+  "h": 1800,
+  "kind": "photo",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "che-model-3": {
+  "w": 2400,
+  "h": 1800,
+  "kind": "photo",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "rev-a102": {
+  "w": 3000,
+  "h": 2070,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "pav-study-1": {
+  "w": 1400,
+  "h": 922,
+  "kind": "photo",
+  "sizes": {
+   "800": 800
+  },
+  "fallback": true
+ },
+ "pav-study-2": {
+  "w": 1244,
+  "h": 818,
+  "kind": "photo",
+  "sizes": {
+   "800": 800
+  },
+  "fallback": true
+ },
+ "fen-pubpriv": {
+  "w": 2960,
+  "h": 3000,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-types": {
+  "w": 3000,
+  "h": 2350,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-typology": {
+  "w": 3000,
+  "h": 1652,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-secmodel": {
+  "w": 2400,
+  "h": 1800,
+  "kind": "photo",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-secmodel-2": {
+  "w": 2400,
+  "h": 1800,
+  "kind": "photo",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "fen-massmodel": {
+  "w": 2400,
+  "h": 1800,
+  "kind": "photo",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ },
+ "rev-a101": {
+  "w": 3000,
+  "h": 2070,
+  "kind": "drawing",
+  "sizes": {
+   "800": 800,
+   "1600": 1600
+  },
+  "fallback": false
+ }
+}
