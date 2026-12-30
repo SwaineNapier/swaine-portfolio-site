@@ -16,7 +16,7 @@ IMG = json.load(open(os.path.join(ROOT, "tools", "images.json")))
 NAME = "Swaine D. Napier"
 EMAIL = "swainedn@gmail.com"
 LINKEDIN = "https://www.linkedin.com/in/swaine-d-napier-90baa4246"
-RESUME = None  # PLACEHOLDER: set to "resume.pdf" once you put your résumé PDF in site/
+RESUME = "resume.pdf"
 
 PROJECTS = [
     {

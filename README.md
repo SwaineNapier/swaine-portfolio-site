@@ -7,8 +7,8 @@ The website is the `site/` folder. It's plain HTML, CSS and a little JavaScript,
 - **GitHub Pages:** push `site/` to a repo and turn on Pages
 - **Vercel:** `vercel deploy site`
 
-## Placeholders to fill in
-- **Résumé:** put your PDF at `site/resume.pdf`. In `tools/build_site.py`, set `RESUME = "resume.pdf"`, then rebuild.
+## Updating the résumé
+Replace `site/resume.pdf` with a new PDF of the same name. No rebuild needed.
 
 ## Changing text or images
 All project text is in `PROJECTS` in `tools/build_site.py`. Each image's source file is listed in `tools/build_images.py`.
